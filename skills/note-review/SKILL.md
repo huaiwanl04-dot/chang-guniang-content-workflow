@@ -53,7 +53,10 @@ R003 的清单、由个人需求收窄到重点两款、两个独立体验和补
 ## C. 体验、逻辑、语言关
 逐段检查是否有独立观察和合理模拟依据；删除“支撑好、自然放松”等无解释的重复标签。优先用普通直白的大白话、生活场景和具体身体部位表达，不写成产品说明书或测评报告。不要为了画面感机械堆砌动作，也不要擅自加重人物身体状况。比较尽量使用同一姿势/场景；保留竞品价值；人物关注点、情绪来源和语言习惯明确，避免营销腔。
 
-用户原稿只做最小修改，遵循本篇格式、字数、禁词范围及 Emoji 要求。局部修改不能擅自重写全文；只加 Emoji 时，去掉新增 Emoji 后原文必须一致。
+用户原稿只做最小修改，遵循本篇格式、字数、当次明确词语限制及 Emoji 要求。局部修改不能擅自重写全文；只加 Emoji 时，去掉新增 Emoji 后原文必须一致。
+
+## C1. 分轮复核（新稿及全文改稿）
+在现有结构关和事实关之后，分别检查：①读者能否理解每段独立意思；②作者口吻是否被抹平；③核心体验是否有具体依据及与购买问题的关系；④证据、型号、价格口径及真实/模拟边界；⑤主要顾虑是否得到有依据的回应，是否保留适配限制与竞品价值。每个实质问题记录原句、原因、修订句和依据，再检查修改是否破坏前轮。标题、正文、标签的品牌型号必须一致；对相反回弹描述不擅自统一。拒绝虚假自费无广、虚构背书、绝对效果及焦虑催购。无证据的顾虑可明确未解，不补造保证或售后。局部修改仍只做最小范围检查。评估仅为编辑判断，不等同转化数据。
 
 ## D. 修订与状态
 任何实质错误先修正文再复验；不要只给检查表。交付状态：内部模拟候选 / 客观信息待核 / 用户明确通过（仅用户确认）。不使用“真实发布审核通过”状态，不得自称用户已验收。记录失败节点、具体前后句、用户纠正、依据与未决事项；02/03/04/05 按 `references/AGENTS.md` 写回并读回。没有权限时写 pending，不重复创建资料。日常改稿直接交付，除非用户要求审稿过程。
@@ -74,17 +77,3 @@ R003 的清单、由个人需求收窄到重点两款、两个独立体验和补
 ## 用户反馈与 Skill 迭代
 用户明确纠正某种写法，或明确夸奖某种表达/创作方法时，主动提炼本次可复用经验，并询问是否更新相关 Skill。未经用户同意不擅自修改；用户同意后，只更新对应模块并检查保存结果。
 
-
----
-Available file URIs for this installed plugin skill. Use these exact URIs when reading files:
-
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-review/skill.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-review/references/AGENTS.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-review/references/INDEX.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-review/references/PARAGRAPH_REVIEW.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-review/references/RULES.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-review/references/STATUS.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-review/scripts/check_structure.py
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-review/tests/README.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-review/tests/test_structure.py
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-review/tests/fixtures/r003-08-before.json
