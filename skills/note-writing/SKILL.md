@@ -33,6 +33,10 @@ description: 按最新参考笔记和当前模拟人设创作或逐句裂变长�
 
 逐句对标的目标是还原叙事功能、递进、人物语气、情绪和节奏，不是机械复制段落数量，也不是只替换产品名。参考作者的具体亲历不得被说成新人物的真实历史；可以创造功能相同、明确属于模拟的新场景。
 
+## 2A. 购买决策卡（内部使用，不强制写进正文）
+新稿先从当篇资料提取：换枕触发事件、旧方案/备选、想获得的具体体验、最影响选择的顾虑、已有证据与未知项、最终取舍。每项注明来源或模拟设定；没有依据的需求只能标假设，不能从长姑娘卖点倒推消费者需求。只选与母版有关的一个主问题及必要顾虑，不增加固定段落。真实分享只允许使用明确确认的本人经历，商业关系如实披露；当前默认仍为内部模拟，不得声称自费无广或真实亲测。
+按段落锁定已有有效句，再写缺失功能；每个核心体验问：读者能否想象当时发生什么？依据是什么？它如何影响人物选择？不能回答则删、补依据或标待核，不用同义词堆砌。真实局限、竞品优点和不适配条件有依据才写；不强造缺点、焦虑、稀缺、权威或购买催促。价格比较须同型号及明确价格口径，不以贵便宜直接证明价值。
+
 ## 3. 按需调用素材
 优先当前用户明确提供的产品信息，其次项目资料站、产品档案及云盘索引。按品牌、型号、时间、产品版本区分：
 - 已核实客观产品事实；
@@ -89,22 +93,10 @@ description: 按最新参考笔记和当前模拟人设创作或逐句裂变长�
 
 ## 7. 可复制正文格式与 Emoji
 - 可复制正文默认纯文本，不使用星号字符、Markdown 加粗/斜体或星号列表。
-- 标题≤20字、默认总字数含标签≤900字；当次要求优先。厘米数字、长破折号和禁用词按当前规则执行；用户当次明确要求某参数时按当次要求。
+- 标题≤20字、默认总字数含标签≤900字；当次要求优先。厘米数字、长破折号按当前规则执行；不设全局机械禁词；用户当次明确要求某参数时按当次要求。
 - 默认每篇适量使用 Emoji，但根据人物、人设、情绪和参考风格灵活选择；不强制每段都有，不复制固定组合。若参考笔记本身不使用或用户明确要求不加，则不强行添加；用户指定 Emoji 时按当次要求。
 - 只增加 Emoji 时，去掉新增 Emoji 后原文必须保持一致。
 
 ## 8. 用户反馈与规则迭代
 用户明确纠正某种写法或认可某种方法时，提炼可复用经验。未经用户同意不擅自修改 Skill；用户同意后，只更新对应模块并读回核验。
 
-
----
-Available file URIs for this installed plugin skill. Use these exact URIs when reading files:
-
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-writing/skill.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-writing/references/AGENTS.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-writing/references/INDEX.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-writing/references/MULTI_PRODUCT_PROGRESSION.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-writing/references/REVIEW.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-writing/references/RULES.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-writing/references/STATUS.md
-skills://plugins/plugins-6b16d34db66081919cd9560568c4d3a3/note-writing/references/WRITING_METHOD.md
