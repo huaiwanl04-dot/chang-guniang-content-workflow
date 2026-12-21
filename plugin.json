@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "chang-guniang-content-workflow maintainers"
+  },
+  "description": "长姑娘小红书参考笔记高还原裂变、主题与段落设计、自然表达、证据核验和独立逐句审稿。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "按最新参考笔记高还原裂变长姑娘笔记，并完成独立审稿。",
+          "检查主题、段落信息职责、比较条件和表达自然度。"
+        ],
+        "developerName": "chang-guniang-content-workflow",
+        "displayName": "长姑娘内容创作",
+        "longDescription": "由note-writing、note-voice、note-review协作完成母版还原、主题与段落设计、自然表达、事实边界和独立审稿。",
+        "shortDescription": "高还原创作与独立审稿"
+      }
+    }
+  },
+  "name": "chang-guniang-content-workflow",
+  "version": "0.2.2"
+}

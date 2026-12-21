@@ -1,0 +1,5 @@
+interface:
+  display_name: 笔记创作
+  short_description: 高还原度逐句裂变
+policy:
+  allow_implicit_invocation: true

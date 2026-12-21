@@ -1,0 +1,5 @@
+interface:
+  display_name: 笔记表达
+  short_description: 自然口语、生活体验与人物声音
+policy:
+  allow_implicit_invocation: true

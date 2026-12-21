@@ -1,25 +1,18 @@
 # chang-guniang-content-workflow
+面向长姑娘深睡枕的小红书内容创作 Agent Skills。以消费者购买问题为起点、当前指定母版为结构依据、产品事实为边界，连接写作、自然表达与独立审稿。
 
-长姑娘多 AI 协作创作系统。三个核心 Skill 可单独使用，也可串联执行。
+## 本地调用
+三个目录各有标准 SKILL.md（YAML name/description）及必要资源。将整个仓库克隆至本地，以项目目录为工作目录读取 AGENTS.md；可将三个 skill 目录一并放入支持 Agent Skills 的本地应用技能目录，保留相对目录关系。用具体应用的技能发现配置选择这些目录（不同客户端配置不完全相同）。
+- note-writing：消费者决策、母版映射、事实、跨篇差异化及母稿。
+- note-voice：人物声音、生活细节、原文保护。
+- note-review：独立反向审稿、五项硬门禁及纠偏。
+默认内部模拟，不能当真实消费者评价发布。真实商用须有真实经历及准确披露。
 
-## 快速使用
+## 测试
+Python 3，运行 `python -m unittest discover -s skills/note-review/tests -v`。脚本验证独立标注的结构和门禁记录，不检查所有语义、事实或商业成效。三种母版独立盲评见 tests/TRANSFER_REGRESSION.md（Skill 内）。
 
-- 写初稿：读取 `AGENTS.md` 和 `skills/note-writing/SKILL.md`。
-- 润色表达：读取 `skills/note-voice/SKILL.md`，严格保留母版结构与事实。
-- 独立审稿：读取 `skills/note-review/SKILL.md`。
-- 完整流程：Writing → Voice → Review。
-
-## 目录
-
-- `skills/`：三个核心可执行 Skill。
-- `shared/rules/`：迁移时的项目规则快照及项目总纲。
-- `workflows/`：后续扩展的研究、复盘、交接工作流。
-- `tests/`：回归测试与验收。
-
-## 知识库边界
-
-Google Drive 继续保存原始产品资料、消费者评论、母版、任务状态和完整案例。本仓库只保存执行规则、Skill、脱敏测试和工程文档。
-
-## 版本
-
-初始迁移基于现有 v0.1 工程历史，并纳入当前已安装的三个 Skill 与 Google Drive 00/01。旧 v0.1 历史不覆盖，后续通过新提交演进。
+## 长期维护
+- 公开仓库仅放执行规则、脱敏锚点、模拟测试与版本历史。
+- 真实评论、原始母版、订单、账户信息、私有链接及实际业务素材放受权知识库，不提交。
+- 每周复盘写作问题，每月复核产品事实；无真实新证据不盲目改规则。变更记录见 CHANGELOG.md。
+- 本地版本 v0.2.2 合并原仓库 v0.2.1 与云端插件 v0.2.0；不同发布版本号独立递增。

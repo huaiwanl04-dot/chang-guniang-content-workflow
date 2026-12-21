@@ -1,0 +1,5 @@
+interface:
+  display_name: 笔记审核
+  short_description: 反向核验母版与证据
+policy:
+  allow_implicit_invocation: true

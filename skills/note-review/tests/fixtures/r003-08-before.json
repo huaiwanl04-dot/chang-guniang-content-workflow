@@ -1,0 +1,20 @@
+{
+  "source": "2026-12-07 当前窗口08理性消费首稿，按用户要求逐句复核；摘录仅用于内部结构回归，不含消费者原始资料",
+  "expected_form": "product-list",
+  "actual_form": "dimension-guide",
+  "expected_products": 4,
+  "actual_products": 1,
+  "expected_focus": ["重点产品1", "重点产品2"],
+  "actual_focus": ["长姑娘"],
+  "expected": [
+    {"id":"title"}, {"id":"need"}, {"id":"screen"}, {"id":"list"}, {"id":"focus"}, {"id":"primary1"}, {"id":"primary2"}, {"id":"supplement"}, {"id":"close"}, {"id":"tags"}
+  ],
+  "actual": [
+    {"id":"title","status":"covered","position":0,"draft_excerpt":"买枕头做了半个月功课，终于想明白了"},
+    {"id":"need","status":"covered","position":1,"draft_excerpt":"关键还是要搞清楚自己到底需要什么"},
+    {"id":"close","status":"covered","position":6,"draft_excerpt":"我现在觉得买枕头，先搞清楚自己的睡姿、身体需求和预算，比纠结品牌重要多了"},
+    {"id":"tags","status":"covered","position":8,"draft_excerpt":"#长姑娘深睡枕 #枕头测评"}
+  ],
+  "extras": ["高度科普", "软硬科普", "支撑和贴合科普", "价格科普"],
+  "annotation_notes": "人工映射复核：首稿列的是四个测评维度，而非产品清单；无两款重点产品及补充产品。预期4款来自后续AI候选组合，非用户确认，真正的失败与具体数量无关。测试只验证记录能否被检查器拒绝。"
+}
