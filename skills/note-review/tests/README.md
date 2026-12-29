@@ -36,3 +36,6 @@
 
 ## v0.2.4
 核心维度、任务路由、版本对应、规则同步及用例存在性的自动合同测试见 test_execution_contract.py；十四条语义回归见 EXECUTION_REGRESSION.md，冷启动与实际状态见 CLEAN_START.md。内容能力必须独立生成、人工审查；自动测试不替代。
+
+## v0.2.5
+母版忠实度与原稿保护门禁回归：运行 `python -m unittest discover -s skills/note-review/tests -v`。check_fidelity.py 支持 mapping 和 edit 两类记录，详细格式见 FIDELITY_REGRESSION.md。E15–E20 为本轮脱敏语义回归。自动测试只核验文本与标注的一致性；独立生成及用户验收另记。

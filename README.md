@@ -19,3 +19,6 @@ Python 3，运行 `python -m unittest discover -s skills/note-review/tests -v`�
 
 ## v0.2.4 执行入口
 每篇新稿/裂变先核验当前 GitHub 版本，读取 `shared/rules/EXECUTION_PROTOCOL.md` 与 `shared/rules/MEASUREMENT_DIMENSIONS.md`，再按三模块调用。局部改稿只查相关模块；现行规则只在 GitHub 更新。旧云盘和已安装旧插件不自动同步。脱敏回归见 `skills/note-review/tests/EXECUTION_REGRESSION.md`；三母版冷启动测试见 `skills/note-review/tests/CLEAN_START.md`。
+
+## v0.2.5
+新增 `shared/rules/FIDELITY_GATE.md`：对标先映射，写后核实际成稿；用户提交自己的版本默认只审稿。可执行一致性校验见 `skills/note-review/scripts/check_fidelity.py`，测试说明见 `skills/note-review/tests/FIDELITY_REGRESSION.md`。

@@ -27,12 +27,15 @@ class Contract(unittest.TestCase):
             self.assertIn(phrase,s)
     def test_regression_index(self):
         s=read("skills/note-review/tests/EXECUTION_REGRESSION.md")
-        for i in range(1,15): self.assertIn(f"| E{i:02} |",s)
+        for i in range(1,21): self.assertIn(f"| E{i:02} |",s)
     def test_legacy_rules_not_active(self):
         for p in ["shared/rules/PROJECT_SOP.md","skills/note-writing/SKILL.md","skills/note-writing/references/DECISION_PLAYBOOK.md","skills/note-writing/references/WRITING_METHOD.md","skills/note-writing/references/AGENTS.md","skills/note-review/references/AGENTS.md"]:
             s=read(p)
             for stale in ["七维观察","七项是研究分类","高度、软硬、支撑、贴合、回弹、价格、品牌是固定研究维度","正式标准以Google Drive"]:
                 self.assertNotIn(stale,s)
+    def test_fidelity_entrypoints(self):
+        for p in ["AGENTS.md","shared/rules/PROJECT_SOP.md","shared/rules/EXECUTION_PROTOCOL.md","skills/note-writing/SKILL.md","skills/note-review/SKILL.md","skills/note-voice/SKILL.md","skills/note-review/references/HARD_GATES.md"]:
+            self.assertIn("FIDELITY_GATE.md",read(p))
     def test_three_cold_start_cases(self):
         s=read("skills/note-review/tests/CLEAN_START.md")
         for case in ("A｜","B｜","C｜"): self.assertIn(case,s)
