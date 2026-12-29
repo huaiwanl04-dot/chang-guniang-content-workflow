@@ -16,3 +16,6 @@ Python 3，运行 `python -m unittest discover -s skills/note-review/tests -v`�
 - 真实评论、原始母版、订单、账户信息、私有链接及实际业务素材放受权知识库，不提交。
 - 每周复盘写作问题，每月复核产品事实；无真实新证据不盲目改规则。变更记录见 CHANGELOG.md。
 - v0.2.3 增量补充人物行为与消费因果检查；保留 v0.2.2 合并的本地规则。
+
+## v0.2.4 执行入口
+每篇新稿/裂变先核验当前 GitHub 版本，读取 `shared/rules/EXECUTION_PROTOCOL.md` 与 `shared/rules/MEASUREMENT_DIMENSIONS.md`，再按三模块调用。局部改稿只查相关模块；现行规则只在 GitHub 更新。旧云盘和已安装旧插件不自动同步。脱敏回归见 `skills/note-review/tests/EXECUTION_REGRESSION.md`；三母版冷启动测试见 `skills/note-review/tests/CLEAN_START.md`。

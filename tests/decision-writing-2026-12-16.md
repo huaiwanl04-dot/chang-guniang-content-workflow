@@ -1,5 +1,5 @@
 # 决策表达回归案例（2026-12-16）
-来源：Google Drive 鸥鸥-笔记-12月，已读11篇；本案例 好几斤-文案.txt https://drive.google.com/file/d/1qEmc79I4OaIWvsc8MkKgcIYmLIj8K-TI/view 。仅为创作素材，不验证真实亲历。
+来源：Google Drive 鸥鸥-笔记-12月，已读11篇；本案例 好几斤-文案.txt [私有资料链接已省略] 。仅为创作素材，不验证真实亲历。
 外部方法：coreyhaines31/marketingskills 的 marketing-psychology (2eef4a749a132bcfea440e2d7693c435abf08ab9)、customer-research (6fb68214bda721ddeff6a63266ce6d0ceaddefc9)、copywriting (6a502950696c69d6d264d889c9f78bad044963f6)、copy-editing (24128754156ff455ca336d2017b0715d67b27b79)。查询2026-12-16。借鉴决策触发、备选、顾虑、分轮编辑与证据检查；不引入强制CTA、心理操纵、英文禁词或虚假背书。
 ## 同素材对照（内部模拟，不是亲测）
 旧式基线（本次构造，非旧版本实际运行）：之前用的荞麦枕生虫了，后来对比亚朵和长姑娘。亚朵包装精致，睡起来柔软舒服；长姑娘回弹更快，翻身时贴合头颈，性价比更高。综合来看更喜欢长姑娘，大家按需求选择。
